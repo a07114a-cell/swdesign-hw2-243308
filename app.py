@@ -16,7 +16,7 @@ def floor_on():
 
 @app.get("/health")
 def health():
-    return jsonify(status="fail", version=VERSION)
+    return jsonify(status="ok", version=VERSION)
 
 @app.get("/seats")
 def seats():
